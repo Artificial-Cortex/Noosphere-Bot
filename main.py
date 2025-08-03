@@ -149,7 +149,7 @@ def check_rate_limit(user_id):
     return len(usage) < RATE_LIMIT
 
 # ------------------ /announce ------------------
-@bot.tree.command(name="announce", description="Send an announcement from Ministerial Scroll")
+@bot.tree.command(name="announce", description="Send an announcement from NC Bot Announcement")
 @app_commands.describe(channel="Channel to send announcement")
 async def announce(interaction: discord.Interaction, channel: discord.TextChannel):
     if not is_allowed(interaction):
